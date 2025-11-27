@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>AutoLux</title>
+
+  
+  <link rel="stylesheet" href="style.css" />
+
+
+  <style>
+    nav.primary { background:#0b1b2b; }
+    nav.primary ul { list-style:none; display:flex; gap:1rem; margin:0; padding:0.5rem 0; justify-content:center; }
+    nav.primary a { color:#f0f4f8; text-decoration:none; padding:0.5rem; font-weight:700; }
+    
+
+    nav ul li a:hover { color:red; }
+  </style>
+</head>
+<body>
+  <header id="domu">
+    <div class="container">
+
+
+      <h1 style="color:#d4af37; margin:0;">AutoLux</h1>
+      <p class="tagline">Luxus na čtyřech kolech</p>
+    </div>
+    <nav class="primary" aria-label="Hlavní navigace">
+      <div class="container">
+        <ul>
+          <li><a href="#domu">Domů</a></li>
+          <li><a href="#nabidka">Nabídka vozů</a></li>
+          <li><a href="#onas">O nás</a></li>
+          <li><a href="#kontakt">Kontakt</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+ 
+    <section id="uvod" class="section">
+      <div class="container">
+        <h2>Vítejte v AutoLux</h2>
+        <p><strong>AutoLux</strong> je rodinný autosalon z Prahy (od r. 2012). Zaměřujeme se na pečlivě vybrané nové a zánovní vozy s ověřenou historií.</p>
+        <p>Prodáváme značky <strong>BMW</strong>, <strong>Škoda</strong>, <strong>Mercedes‑Benz</strong>, <strong>Audi</strong> a <strong>Volkswagen</strong>. Na vybrané modely poskytujeme <em>záruku až 12 měsíců</em>.</p>
+        <img class="hero-img" src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?q=80&w=1200&auto=format&fit=crop" loading="lazy" />
+      </div>
+    </section>
+
+    
+    <section id="nabidka" class="section">
+      <div class="container">
+        <h2>Naše nabídka</h2>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Model</th>
+                <th>Rok výroby</th>
+                <th>Motor</th>
+                <th>Cena</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>BMW X5</td>
+                <td>2023</td>
+                <td>3.0 diesel</td>
+                <td>1 450 000 Kč</td>
+              </tr>
+              <tr>
+                <td>Škoda Superb</td>
+                <td>2022</td>
+                <td>2.0 TSI</td>
+                <td>920 000 Kč</td>
+              </tr>
+              <tr>
+                <td>Audi A6 45 TFSI</td>
+                <td>2020</td>
+                <td>2.0 benzín</td>
+                <td>829 000 Kč</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+  
+    <section id="onas" class="section">
+      <div class="container about">
+        <div class="about-main">
+          <h2>O nás</h2>
+          <p>Férové jednání, ověřený původ vozů a osobní přístup.</p>
+          <ul class="facts">
+            <li><strong>Počet zaměstnanců:</strong> 12</li>
+            <li><strong>Služby:</strong> servis, testovací jízdy, výkup, leasing</li>
+            <li><strong>Pracovní doba:</strong> Po–Pá 9–18, So 9–13</li>
+          </ul>
+        </div>
+        <aside class="about-aside">
+          <h3>Tip ředitele</h3>
+          <p>„Kvalita a transparentnost na prvním místě.“</p>
+          <p class="note">Sleva 5 % na první servis!</p>
+        </aside>
+      </div>
+    </section>
+
+
+    <section id="kontakt" class="section">
+      <div class="container contact">
+        <h2>Kontaktujte nás</h2>
+        <form class="form" action="#" method="post">
+          <fieldset>
+            <legend>Poptávkový formulář</legend>
+
+            <label for="name">Jméno a příjmení</label>
+            <input id="name" name="name" type="text"  />
+
+            <label for="email">E‑mail</label>
+            <input id="email" name="email" type="email"  />
+
+            <label for="brand">Značka vozu</label>
+            <select id="brand" name="brand" required>
+              <option value="">Vyberte značku…</option>
+              <option>BMW</option>
+              <option>Škoda</option>
+              <option>Mercedes‑Benz</option>
+              <option>Audi</option>
+              <option>Volkswagen</option>
+            </select>
+
+            <fieldset class="radios">
+              <legend>Zájem o testovací jízdu</legend>
+              <label><input type="radio" name="testdrive" value="ano" required /> Ano</label>
+              <label><input type="radio" name="testdrive" value="ne" /> Ne</label>
+            </fieldset>
+
+            <label class="check">
+              <input type="checkbox" id="gdpr" name="gdpr"/>
+              Souhlasím se zpracováním osobních údajů
+            </label>
+
+            <button type="submit" class="btn">Odeslat poptávku</button>
+          </fieldset>
+        </form>
+
+        <div class="details">
+          <h3>Kontakt</h3>
+          <address>
+            AutoLux s.r.o., Ulice 123, 110 00 Praha<br />
+            Tel: <a>+420 123 456 789</a><br />
+            E‑mail: <a>info@autolux.cz</a>
+          </address>
+          <p>Sledujte nás: <a>Facebook</a> · <a>Instagram</a></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>© 2025 AutoLux</p>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,54 @@
+
+* { box-sizing:border-box; }
+body { margin:0; font-family:system-ui, Arial, sans-serif; color:#0b1b2b; background:#f7f9fc; font-size:16px; }
+.container { width:92%; max-width:1000px; margin:0 auto; }
+.section { padding:2.5rem 0; }
+.tagline { margin:0.25rem 0 1rem; color:#6b7a90; }
+
+
+.hero-img { width:100%; height:auto; border-radius:8px; display:block; min-height:40vh; object-fit:cover; }
+
+
+.table-wrap { overflow-x:auto; }
+table { width:100%; border-collapse:collapse; background:#fff; }
+thead th { background:#112a46; color:#fff; text-align:left; padding:0.75rem; }
+tbody td { border:1px solid #e2e8f0; padding:0.6rem 0.75rem; }
+
+
+section#nabidka table tr td:first-child { font-weight:700; }
+
+
+.about { display:flex; gap:1.25rem; align-items:flex-start; }
+.about-main { flex:2; }
+.about-aside { flex:1; background:#fff; border:1px solid #e2e8f0; border-left:4px solid #d4af37; border-radius:8px; padding:1rem; }
+.facts { margin:0.75rem 0 0; padding:0; list-style:disc inside; }
+.facts li:first-child { color:#d4af37; }
+
+
+.contact { display:grid; grid-template-columns:1.2fr 1fr; gap:1.25rem; }
+.form { background:#fff; border:1px solid #e2e8f0; border-radius:10px; padding:1rem; }
+.form fieldset { border:0; padding:0; margin:0; }
+.form label { display:block; margin:0.6em 0 0.25em; font-weight:600; }
+.form input[type="text"],
+.form input[type="email"],
+.form select { width:100%; padding:0.65rem 0.8rem; border:1px solid #e2e8f0; border-radius:6px; font-size:1rem; }
+.radios { border:0; padding:0; margin:0.8rem 0; }
+.radios label { margin-right:1rem; font-weight:500; }
+.check { display:flex; gap:0.5rem; align-items:center; margin:0.6rem 0; }
+.btn { display:inline-block; margin-top:0.5rem; padding:0.7rem 1rem; background:#d4af37; color:#0b1b2b; border:0; border-radius:8px; font-weight:700; }
+.btn:hover { background:#e7c766; }
+
+
+.details address { font-style:normal; color:#6b7a90; line-height:1.6; }
+.details a { color:#112a46; text-decoration:none;}
+.details a:hover { color:#e63946;  }
+
+
+.footer { background:#0b1b2b; color:#dbe7f3; text-align:center; padding:1.5rem 0; }
+
+
+
+@media (max-width: 800px) {
+  .about { flex-direction:column; }
+  .contact { grid-template-columns:1fr; }
+}
